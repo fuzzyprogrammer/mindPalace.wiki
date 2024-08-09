@@ -72,8 +72,6 @@
 - **Authentication**: Use strong password policies and secure token storage.
 - **Access Control**: Implement role-based access control (RBAC) if needed.
 
-Sure! Here's a detailed directory structure for the **MindPalace** project, along with more details about each component:
-
 ### Directory Structure
 
 ```
